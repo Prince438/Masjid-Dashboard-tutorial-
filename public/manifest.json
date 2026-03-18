@@ -1,0 +1,41 @@
+{
+  "name": "Masjid Al-Hidayah",
+  "short_name": "Masjid",
+  "description": "Waktu solat, pengumuman & maklumat Masjid Al-Hidayah",
+  "theme_color": "#064e3b",
+  "background_color": "#020617",
+  "display": "standalone",
+  "orientation": "portrait",
+  "start_url": "/",
+  "scope": "/",
+  "lang": "ms",
+  "categories": ["lifestyle", "religion"],
+  "icons": [
+    {
+      "src": "/images/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/images/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Waktu Solat",
+      "short_name": "Solat",
+      "url": "/",
+      "description": "Lihat waktu solat hari ini"
+    },
+    {
+      "name": "Paparan TV",
+      "short_name": "TV",
+      "url": "/tv",
+      "description": "Buka mod paparan TV"
+    }
+  ]
+}
