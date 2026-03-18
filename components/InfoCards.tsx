@@ -69,7 +69,7 @@ export default function InfoCards() {
             <Mail className="w-4 h-4 text-blue-400 shrink-0" />
             <div>
               <p className="text-xs text-white/40">Email</p>
-              <p className="text-sm font-semibold text-white">{MASJID_CONFIG.contact.email}</p>
+              <p className="text-sm font-semibold text-white break-all">{MASJID_CONFIG.contact.email}</p>
             </div>
           </a>
         </div>
